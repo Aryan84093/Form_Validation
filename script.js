@@ -6,11 +6,11 @@ let p_pass = document.querySelector("#passwordError");
 
 
 form.addEventListener("submit",(dets)=>{
+
     dets.preventDefault();
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
     let email_ans = emailRegex.test(email.value);
-    console.log(email_ans);
-    if(email_ans===false){
+    if(!email_ans){
         p_email.textContent="Invalid Email";
     }
     else{
@@ -18,12 +18,11 @@ form.addEventListener("submit",(dets)=>{
     }
 
     const passwordRegex = /^(?=.*[A-Za-z])(?=.*\d).{8,}$/;
-    let pass_ans = passwordRegex.test(password.value)
-    console.log(pass_ans)
-    if(pass_ans === false){
+    let pass_ans = passwordRegex.test(password.value);
+    if(!pass_ans){
         p_pass.textContent = "Invalid password";
     }
     else{
         p_pass.textContent="";
     }
-})
+});
