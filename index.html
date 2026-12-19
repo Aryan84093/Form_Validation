@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Validation Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <form id="myForm" novalidate>
+    <h2>Login</h2>
+
+    <label for="email">Email:</label>
+    <input autocomplete="off" type="text" id="email" placeholder="Enter email">
+    <p id="emailError" class="error"></p>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" placeholder="Enter password">
+    <p id="passwordError" class="error"></p>
+
+    <button type="submit">Submit</button>
+    <p id="result"></p>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
